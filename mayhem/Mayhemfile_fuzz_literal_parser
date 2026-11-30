@@ -1,0 +1,10 @@
+project: savantenvs/bx
+target: fuzz-literal-parser
+
+cmds:
+  - cmd: /mayhem/fuzz_literal_parser
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-literal-parser/testsuite

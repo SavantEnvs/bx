@@ -1,0 +1,2 @@
+bx.test -i 42 --float 1.5 -b true "quoted arg" --output a b pos1
+second -s 'x y' --help

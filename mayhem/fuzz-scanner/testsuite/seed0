@@ -1,0 +1,4 @@
+
+foo{bar}
+line two foo
+  {nested {x}} end
