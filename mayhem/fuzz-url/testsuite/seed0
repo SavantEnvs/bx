@@ -1,0 +1,1 @@
+scheme://username:password@host.rs:80/this/is/path/index.php?query="value"#fragment
